@@ -14,7 +14,7 @@
 
 ## Why this exists
 
-During my research internship at AIST in Japan I wrote a single-robot A* planner on an occupancy grid ([nav_3dgs_pano](https://github.com/guilhem0908/nav_3dgs_pano)), and I prepared a ROS 2 interface for Kachaka, a mobile robot that docks under a shelf and carries it ([KachakaNavigation](https://github.com/guilhem0908/KachakaNavigation)). One robot on an empty map never meets the first question an Industry 4.0 smart factory (Usine 4.0) asks about a fleet: what happens when a dozen of them share one aisle? This repository is a personal side project in which I write a new grid A* (new code, not the AIST planner), then add time to it, then a reservation table, then Conflict-Based Search, and measure the outcome instead of only animating it. It is a personal project, independent of the final-year class project on Usine 4.0 at UPSSITECH (in progress). It was written with AI assistance, as the commit trailers say; the reasoning behind each choice is in [docs/design.md](docs/design.md).
+During a research internship at AIST in Japan, I wrote a single-robot A\* planner on an occupancy grid ([nav_3dgs_pano](https://github.com/guilhem0908/nav_3dgs_pano)) and a ROS 2 interface for the Kachaka mobile robot ([KachakaNavigation](https://github.com/guilhem0908/KachakaNavigation)). Single-robot navigation leaves aside the multi-agent bottleneck in intralogistics: what happens when a dozen AMRs share narrow factory aisles? This simulation study implements space-time A\*, a reservation table, and Conflict-Based Search (CBS) from scratch to quantify throughput, gridlock conditions, and optimality gaps across layouts (see [docs/design.md](docs/design.md)).
 
 ## Results
 
